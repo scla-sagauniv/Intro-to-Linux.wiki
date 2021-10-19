@@ -1,7 +1,7 @@
 # Welcome to the Intro-to-Linux wiki!
 ## このWikiではLinuxの基本について説明します。
 ### 目次(予定)
-- [なぜLinuxを学ばなければいけないか](/wiki/なぜLinuxを学ばなければいけないか.md)
+- なぜLinuxを学ばなければいけないか
 - CUIとGUI
 - CUIに慣れる
 - ちょっとだけLinuxの中身を覗いてみる
