@@ -1,6 +1,6 @@
 # Intro-to-Linux
 ## 目次(予定)
-- なぜLinuxを学ばばなければいけないか
+- [なぜLinuxを学ばなければいけないか](/wiki/なぜLinuxを学ばなければいけないか.md)
 - CUIとGUI
 - CUIに慣れる
 - ちょっとだけLinuxの中身を覗いてみる
