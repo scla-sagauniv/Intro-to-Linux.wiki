@@ -7,7 +7,6 @@ author: [Kai ISHIZUKA](https://firestarter2501.dev)
 - [CUIとGUI](https://github.com/scla-sagauniv/Intro-to-Linux/wiki/2.CUI%E3%81%A8GUI)
 - [CUIに慣れる](https://github.com/scla-sagauniv/Intro-to-Linux/wiki/3.CUI%E3%81%AB%E6%85%A3%E3%82%8C%E3%82%8B)
 - [ちょっとだけLinuxの中身を覗いてみる](https://github.com/scla-sagauniv/Intro-to-Linux/wiki/4.%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%81%A0%E3%81%91Linux%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%82%92%E8%A6%97%E3%81%84%E3%81%A6%E3%81%BF%E3%82%8B)
-- sudo(須藤さん)の正体
 - Linuxの兄弟(Distribution)はたくさんいる
 - パッケージマネージャ
 - 環境変数(Pathを通すの)は大事
