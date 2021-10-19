@@ -1,7 +1,8 @@
 # Intro-to-Linux
+### 目次(予定)
 - [なぜLinuxを学ばなければいけないか](https://github.com/scla-sagauniv/Intro-to-Linux/wiki/1.%E3%81%AA%E3%81%9CLinux%E3%82%92%E5%AD%A6%E3%81%B0%E3%81%AA%E3%81%91%E3%82%8C%E3%81%B0%E3%81%84%E3%81%91%E3%81%AA%E3%81%84%E3%81%8B)
 - [CUIとGUI](https://github.com/scla-sagauniv/Intro-to-Linux/wiki/2.CUI%E3%81%A8GUI)
-- CUIに慣れる
+- [CUIに慣れる](https://github.com/scla-sagauniv/Intro-to-Linux/wiki/3.CUI%E3%81%AB%E6%85%A3%E3%82%8C%E3%82%8B)
 - ちょっとだけLinuxの中身を覗いてみる
 - sudo(須藤さん)の正体
 - Linuxの兄弟(Distribution)はたくさんいる
